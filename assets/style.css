@@ -1,0 +1,703 @@
+/* ==========================================================================
+   БАЗОВЫЕ СТИЛИ ВЕБ-САЙТА (Интерфейс на экране)
+   ========================================================================== */
+body {
+    background-color: #f8f9fa;
+    color: #212529;
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+}
+
+/* Карточки резюме и проектов */
+.custom-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+/* Базовая разметка заголовков карточек */
+.custom-card h1 { font-size: 1.75rem; font-weight: 700; color: #2c3e50; }
+.custom-card h2 { 
+    font-size: 1.4rem; 
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 0.5rem;
+}
+.custom-card h3 { font-size: 1.22rem; font-weight: 600; color: #2c3e50; }
+.custom-card h4 { font-size: 1.05rem; font-weight: 600; color: #495057; }
+.custom-card h5 { font-size: 0.88rem; font-weight: 500; color: #6c757d; }
+
+.print-contacts,
+.print-only {
+    display: none !important;
+}
+
+/* Тонкий серый таймлайн вакансий */
+.timeline-item {
+    border-left: 2px solid #dee2e6;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.achievement-list {
+    padding-left: 1.2rem;
+}
+
+.achievement-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* Таблицы в Markdown */
+table {
+    width: 100%;
+    margin-bottom: 1rem;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 0.6rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+table th {
+    border-bottom: 2px solid #495057;
+}
+
+/* Оформление инлайн-кода */
+code {
+    font-family: 'JetBrainsMono NF', 'Fira Code', 'Courier New', monospace;
+    color: #60933B !important;
+    background-color: #f4f6f4 !important;   
+    border: 1px solid #e1e5e1 !important;   
+    padding: 0.15rem 0.35rem;
+    border-radius: 6px;
+}
+
+/* Общий контейнер подсветки кода Pygments */
+.codehilite {
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+/* Блок pre (многострочный код) наследует цвета от активной темы Pygments */
+pre {
+    background-color: inherit !important; 
+    color: inherit !important;            
+    padding: 1.2rem !important;
+    border-radius: 8px !important;
+    overflow-x: auto !important;
+    line-height: 1.5 !important;
+    text-align: left !important;
+    border: none !important;
+    margin-bottom: 0 !important;          
+}
+
+pre code {
+    color: inherit !important;
+    background-color: transparent !important;
+    padding: 0 !important;
+    border: none !important;
+}
+
+/* Теплые приглушенные бейджи-таблетки */
+.tech-badge, .date-badge {
+    background-color: #f4f3ef !important;
+    color: #212529 !important;
+    border: 1px solid #e4e3de !important;
+    font-size: 0.82em;
+    padding: 0.25rem 0.55rem;
+    border-radius: 12px;
+    display: inline-block;
+    text-decoration: none;
+    white-space: nowrap !important;
+}
+
+.tech-badge {
+    margin-right: 0.3rem;
+    margin-bottom: 0.4rem;
+}
+
+.date-badge {
+    font-weight: 500;
+}
+
+/* Автоматическое масштабирование картинок внутри статей */
+.article-content img {
+    max-width: 100%;              
+    height: auto;                 
+    display: block;               
+    margin: 2rem auto;            
+    border-radius: 8px;           
+    border: 1px solid #dee2e6;    
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03); 
+}
+
+/* ==========================================================================
+   ТИПОГРАФИКА ВНУТРИ СТАТЕЙ (Секция чтения)
+   ========================================================================== */
+
+/* Главный заголовок статьи (Особый статус) */
+.article-main-title {
+    font-size: 2.3rem !important;
+    color: #1a365d !important;         
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
+    text-align: center;
+    line-height: 1.2 !important;
+}
+
+.article-title-divider {
+    border-top: 3px solid #1a365d !important;
+    opacity: 0.85 !important;
+    margin-top: 0.6rem !important;
+}
+
+/* Заголовки внутри текста статьи */
+.article-content h1, 
+.article-content h2, 
+.article-content h3 {
+    color: #212529 !important;
+    font-weight: 700 !important;
+    margin-top: 2.6rem !important;
+    margin-bottom: 1.2rem !important;
+    line-height: 1.35 !important;
+}
+
+.article-content > h1:first-child,
+.article-content > h2:first-child,
+.article-content > h3:first-child {
+    margin-top: 0 !important;
+}
+
+.article-content h1, 
+.article-content h2 {
+    border-bottom: 1px solid #e9ecef !important;
+    padding-bottom: 0.5rem !important;
+}
+
+.article-content h1 { font-size: 1.7rem !important; }
+.article-content h2 { font-size: 1.45rem !important; }
+.article-content h3 { font-size: 1.25rem !important; margin-top: 2.2rem !important; }
+
+.article-content h4 {
+    color: #495057 !important;
+    font-weight: 600 !important;
+    font-size: 1.1rem !important;
+    margin-top: 1.8rem !important;
+    margin-bottom: 0.8rem !important;
+}
+
+.article-content p {
+    line-height: 1.65;
+    margin-bottom: 1.3rem;
+    color: #333333;
+}
+
+.article-content ul, 
+.article-content ol {
+    margin-bottom: 1.3rem;
+    padding-left: 1.8rem;
+}
+
+.article-content li {
+    margin-bottom: 0.4rem;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   КОМПАКТНАЯ GIT-BRANCH НАВИГАЦИЯ (TOC SIDEBAR)
+   ========================================================================== */
+.toc-sidebar {
+    position: sticky;
+    top: 2rem;
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+}
+
+.toc-title {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 800;
+    color: #212529;   
+    margin-bottom: 1.2rem;
+    border-bottom: 2px solid #212529; 
+    padding-bottom: 0.5rem;
+}
+
+.toc-sidebar .toc ul {
+    list-style-type: none;
+    padding-left: 1rem; 
+    position: relative;
+    margin-bottom: 0;
+}
+
+.toc-sidebar .toc > ul {
+    padding-left: 0.2rem;
+}
+
+.toc-sidebar .toc li {
+    position: relative;
+    padding-left: 1rem; 
+    margin-bottom: 0.4rem;
+}
+
+.toc-sidebar .toc li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -0.3rem;
+    bottom: 0;
+    border-left: 1px solid #dee2e6; 
+}
+
+.toc-sidebar .toc li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6rem;                       
+    width: 0.6rem;                     
+    height: 0.4rem;
+    border-bottom: 1px solid #dee2e6;  
+}
+
+.toc-sidebar .toc li:last-child::before {
+    height: 0.9rem; 
+    bottom: auto;
+}
+
+.toc-sidebar .toc a {
+    color: #495057;
+    text-decoration: none;
+    font-size: 0.85rem;
+    display: block;
+    padding: 0.15rem 0;
+    transition: all 0.15s ease;
+}
+
+.toc-sidebar .toc a:hover {
+    color: #0d6efd;
+    padding-left: 0.2rem;
+}
+
+@media (max-width: 767.98px) {
+    .toc-sidebar {
+        position: static !important;
+        max-height: 220px !important;
+        overflow-y: auto !important;
+        margin-bottom: 1.5rem !important;
+    }
+}
+
+/* ==========================================================================
+   ФИЛЬТРАЦИЯ ТЕГОВ (PROJECTS HUB)
+   ========================================================================== */
+.filter-sidebar {
+    position: sticky;
+    top: 2rem;
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+}
+
+.filter-title {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+    color: #6c757d;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #e9ecef;
+    padding-bottom: 0.4rem;
+}
+
+#tag-cloud {
+    max-height: 180px;
+    overflow-y: auto;
+    padding-right: 0.3rem;
+}
+
+.filter-sidebar .tag-button {
+    display: block; 
+    width: 100%;
+    text-align: left;
+    padding: 0.4rem 0.6rem;
+    margin-bottom: 0.3rem;
+    background-color: transparent !important; 
+    color: #495057 !important; 
+    border: none !important;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-size: 0.9em;
+    border-radius: 4px;
+}
+
+.filter-sidebar .tag-button:hover {
+    background-color: #f0f2f5 !important; 
+    color: #212529 !important;
+}
+
+.filter-sidebar .tag-button.active {
+    background-color: #212529 !important; 
+    color: #ffffff !important;            
+    font-weight: 600;
+}
+
+/* Минималистичные полосы прокрутки */
+#tag-cloud::-webkit-scrollbar,
+.toc-sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+#tag-cloud::-webkit-scrollbar-track,
+.toc-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#tag-cloud::-webkit-scrollbar-thumb,
+.toc-sidebar::-webkit-scrollbar-thumb {
+    background: #ced4da;
+    border-radius: 4px;
+}
+
+#tag-cloud::-webkit-scrollbar-thumb:hover,
+.toc-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #adb5bd;
+}
+
+/* Оптимизация для смартфонов */
+@media (max-width: 575.98px) {
+    .custom-card {
+        padding: 1.25rem !important;
+    }
+    .timeline-item {
+        padding-left: 0.8rem !important;
+        margin-bottom: 1.5rem !important;
+    }
+    .achievement-list {
+        padding-left: 1rem !important;
+    }
+}
+
+/* ==========================================================================
+   СТИЛИ ДЛЯ ПЕЧАТИ (Оптимизировано для PDF-экспорта резюме на 1 лист A4)
+   ========================================================================== */
+@media print {
+    @page {
+        margin: 0.45cm;
+        size: A4 portrait;
+    }
+
+    html, body {
+        background-color: #ffffff !important;
+        color: #000000 !important;
+        font-size: 7.8pt !important;
+        line-height: 1.24 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    nav, footer, .d-flex.justify-content-end, .toc-sidebar, .filter-sidebar,
+    .navbar-toggler, .btn, .d-print-none {
+        display: none !important;
+    }
+
+    .container {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .row {
+        display: grid !important;
+        grid-template-columns: 32% 52% 12% !important;
+        column-gap: 2% !important;
+        row-gap: 0.55rem !important; /* Увеличен отступ между секциями */
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .col-12.col-md-8, .col-12.col-md-4 {
+        display: contents !important;
+    }
+
+    /* Единая карточка секции */
+    .custom-card {
+        background: #ffffff !important;
+        border: 1px solid #dee2e6 !important; 
+        border-radius: 5px !important;       
+        padding: 0.5rem 0.75rem !important; /* Больше пространства внутри карточек */
+        margin-bottom: 0 !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        box-shadow: none !important;         
+    }
+
+    /* Заголовки секций */
+    .custom-card h2, 
+    .custom-card h4 {
+        font-size: 8.8pt !important;
+        font-weight: 700 !important;
+        color: #000000 !important;
+        margin-bottom: 0.35rem !important; /* Больше отступа под линией заголовка */
+        padding-bottom: 0.2rem !important;  /* Больше отступа до разделительной черты */
+        border-bottom: 1px solid #dee2e6 !important;
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    .custom-card h2 i, 
+    .custom-card h4 i {
+        font-size: 9.5pt !important;
+        margin-right: 0.35rem !important;
+    }
+
+    .custom-card p, 
+    .custom-card span, 
+    .custom-card li, 
+    .custom-card div,
+    .text-muted, 
+    .small {
+        font-size: 7.8pt !important; 
+        color: #000000 !important;
+    }
+
+    .custom-card p {
+        margin-bottom: 0.25rem !important;
+    }
+
+    /* ==========================================================================
+       ПОРЯДОК БЛОКОВ
+       ========================================================================== */
+
+    /* 1. Шапка: Профиль (Колонка 1) */
+    .col-12.col-md-4 .custom-card:nth-child(1) {
+        grid-column: 1 !important;
+        order: 1 !important;
+        text-align: left !important;
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 0.5rem !important;
+    }
+
+    .rounded-circle {
+        width: 58px !important;
+        height: 58px !important;
+        margin: 0 !important;
+        display: block !important;
+        flex-shrink: 0 !important;
+    }
+
+    .profile-details {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 0.05rem !important;
+    }
+
+    .profile-details h4 {
+        border: none !important;
+        margin: 0 0 0.05rem 0 !important;
+        padding: 0 !important;
+        font-size: 10.5pt !important;
+    }
+
+    .profile-details p.subtitle-p,
+    .col-12.col-md-4 .custom-card:nth-child(1) p {
+        display: none !important;
+    }
+
+    .contact-links {
+        display: none !important;
+    }
+
+    .print-contacts,
+    .print-only {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 0.05rem !important;
+    }
+
+    .print-contacts span,
+    .print-only span {
+        font-size: 7.2pt !important;
+    }
+
+    /* 2. Шапка: Образование (Колонка 2) */
+    .col-12.col-md-4 .custom-card:nth-child(3) {
+        grid-column: 2 !important;
+        order: 2 !important;
+    }
+    
+    .col-12.col-md-4 .custom-card:nth-child(3) h5 {
+        font-size: 7.8pt !important;
+        font-weight: bold !important;
+        margin-bottom: 0.05rem !important;
+    }
+
+    /* 3. Шапка: QR-код (Колонка 3) */
+    .col-12.col-md-4 .custom-card:nth-child(5).qr-card {
+        grid-column: 3 !important;
+        order: 3 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 0.2rem !important; 
+    }
+
+    .col-12.col-md-4 .custom-card:nth-child(5).qr-card img {
+        width: 46px !important; 
+        height: 46px !important;
+        margin-bottom: 0.05rem !important;
+    }
+
+    .col-12.col-md-4 .custom-card:nth-child(5).qr-card .qr-label {
+        font-size: 5.5pt !important;
+        font-weight: bold !important;
+    }
+
+    /* 4. Quick Info (Второй ряд слева) */
+    .col-12.col-md-4 .custom-card:nth-child(2) {
+        grid-column: 1 !important;
+        order: 4 !important;
+    }
+
+    .col-12.col-md-4 .custom-card:nth-child(2) li {
+        margin-bottom: 0.12rem !important;
+    }
+
+    /* 5. Languages (Второй ряд справа) */
+    .col-12.col-md-4 .custom-card:nth-child(4) {
+        grid-column: 2 / span 2 !important;
+        order: 4 !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        align-content: flex-start !important;
+    }
+
+    .col-12.col-md-4 .custom-card:nth-child(4) h4 {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+    }
+
+    .col-12.col-md-4 .custom-card:nth-child(4) > div {
+        flex: 0 0 48% !important;
+        width: 48% !important;
+        margin-bottom: 0.15rem !important;
+        margin-right: 4% !important;
+    }
+
+    .col-12.col-md-4 .custom-card:nth-child(4) > div:nth-of-type(2n) {
+        margin-right: 0 !important;
+    }
+
+    /* Скрываем прогресс-бары на печати */
+    .progress {
+        display: none !important;
+    }
+
+    /* 6. Summary (Над опытом работы на всю ширину) */
+    .col-12.col-md-8 .custom-card:nth-child(1) {
+        display: block !important;
+        grid-column: 1 / -1 !important; 
+        order: 5 !important; 
+    }
+
+    .col-12.col-md-8 .custom-card:nth-child(1) p {
+        margin-bottom: 0.35rem !important; /* Увеличено расстояние между абзацами */
+        line-height: 1.28 !important;
+    }
+
+    .col-12.col-md-8 .custom-card:nth-child(1) p:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    /* 7. Опыт работы (Work Experience) */
+    .col-12.col-md-8 .custom-card:nth-child(2) {
+        grid-column: 1 / -1 !important;
+        order: 6 !important;
+    }
+
+    .timeline-item {
+        border-left: 1px solid #dee2e6 !important;
+        padding-left: 0.65rem !important; 
+        margin-bottom: 0.48rem !important; /* Четкое визуальное разделение мест работы */
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+    }
+
+    .timeline-item:last-child {
+        margin-bottom: 0 !important;
+    }
+
+    .timeline-item h4 {
+        border-bottom: none !important;
+        font-size: 8.2pt !important;
+        margin-bottom: 0.15rem !important; /* Отступ под должностью */
+        padding-bottom: 0 !important;
+    }
+
+    .timeline-item .fst-italic {
+        font-size: 7.2pt !important;
+        margin-bottom: 0.15rem !important;
+        line-height: 1.15 !important;
+    }
+
+    .achievement-list {
+        margin-bottom: 0 !important;
+        padding-left: 1rem !important;
+    }
+
+    .achievement-list li {
+        margin-bottom: 0.06rem !important;
+        line-height: 1.22 !important;
+    }
+
+    /* Скрываем теги технологий на бумаге для чистоты и экономии места */
+    .tech-tags {
+        display: none !important;
+    }
+
+    .date-badge {
+        background-color: #f4f3ef !important; 
+        font-size: 6.5pt !important;
+        padding: 0.1rem 0.35rem !important;  
+        border-radius: 8px !important;       
+        margin-right: 0.2rem !important;
+        margin-bottom: 0 !important;
+    }
+
+    /* 8. Блок рекомендаций (Подвал листа) */
+    .col-12.col-md-8 .custom-card:nth-child(3) {
+        display: block !important;
+        grid-column: 1 / -1 !important;
+        order: 7 !important;
+        margin-top: 0.2rem !important;
+    }
+
+    .print-row-compact {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        width: 100% !important;
+        margin: 0 !important;
+        gap: 0.8rem !important;
+    }
+
+    .print-row-compact > div {
+        flex: 1 !important;
+    }
+}
